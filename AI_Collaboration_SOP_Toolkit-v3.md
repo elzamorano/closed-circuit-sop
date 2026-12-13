@@ -1,7 +1,46 @@
 # AI Collaboration SOP & 4-File Architecture Toolkit
 
 ## Quick-Start Guide & Operational Hygiene
+### Optional Advanced: Multi-Model Circuit Protocol
 
+This is an optional operating mode for users who want higher epistemic pressure than a single-model workflow. It is not required to use the four-file architecture.
+
+#### Core Principle
+Only one AI (the **Compiler**) is authorized to write or update the Master Architecture and Closed Circuit baseline documents. All other AIs are **Non-Compilers**. They may propose, challenge, and stress-test, but they never write the baseline themselves.
+
+#### Roles
+- **Compiler AI**: Sole writer of the Master and Closed Circuit. Performs final reconciliation. Produces numbered proposal lists with recommendations for the user.
+- **Non-Compiler AIs**: Receive only the current Master + Closed Circuit (and a patch file if one exists). Produce structured handoff documents containing proposals and justifications.
+- **User**: Final decision authority. Approves, rejects, or defers every proposed change. Engages directly with AIs on open questions.
+
+#### How the Circuit Generates Pressure
+
+**1. Handoffs force inter-AI challenge**  
+A Non-Compiler produces a `handoff.md` that contains a concrete proposal plus its justification. That document is then given to the next AI along with the current baseline. Because the receiving AI works from the same fixed Master + Closed Circuit, it must evaluate the incoming proposal against the locked tiers rather than against its own prior conversation history. This creates structured adversarial pressure: the second AI is forced to support the proposal with stronger reasoning, attack its weak joints, or offer a counter-proposal. Successive handoffs therefore stress-test claims before they ever reach the Compiler.
+
+**2. The Tier 3 document drives active user engagement**  
+When the Tier 3 Open Questions document is provided to an AI (especially a Non-Compiler), the AI receives a list of deliberately unresolved, quarantined items. Because those items are explicitly marked as open and outside the baseline, the AI is licensed — and expected — to treat them as live discussion points. This naturally pulls the AI into active questioning and exploration with the user instead of only defending or refining the locked architecture. The Open Questions document therefore functions as the conversation driver: it keeps the user in the decision seat on everything that is still genuinely open.
+
+#### Standard Flow
+1. Non-Compiler AIs work from the current baseline and produce a `handoff.md` (proposal + justification).
+2. Handoffs are passed to the next AI and/or the user, creating successive rounds of challenge.
+3. When useful and token budget allows, the Tier 3 Open Questions document is provided so the AI can engage the user on open edges.
+4. At the end of a round, the user works with the Compiler AI.
+5. The Compiler produces a numbered, annotated list of all active proposals together with its recommendations.
+6. The user decides or defers each item.
+7. Only after user approval does the Compiler write an updated version of the affected baseline files (or a Consolidated Patch). Version bumps occur only at the end of a Compiler session in which at least one change was approved.
+8. Deferred or still-open items remain in (or are moved to) the Tier 3 Open Questions document. They do not enter the Master or Closed Circuit until promoted through the full process.
+
+#### Key Discipline Rules
+- Non-Compilers never edit the Master or Closed Circuit directly.
+- Ordinary discussion does not create a document change or version bump.
+- Tier promotions and demotions require explicit justification and user verdict.
+- Change notes stay in chat or in the handoff; they are not written into the baseline documents unless the user requests it.
+- The Tier 3 document is the quarantine zone for speculative, unresolved, or personal-note material.
+
+#### When to Use This Mode
+Use the multi-model circuit when you want adversarial pressure on Tier 2 claims, cross-model stress-testing of proposals, and active user engagement on open questions.  
+Stay with single-model sessions when speed, simplicity, or maximum token economy is the higher priority.
 ### 1. Day 1: The Bootstrap Prompt
 *To populate your initial templates automatically without filling in brackets manually, paste this prompt into a fresh chat alongside the blank templates below:*
 
