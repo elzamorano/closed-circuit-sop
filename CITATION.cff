@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+authors:
+  - family-names: "Zamorano"
+    given-names: "Emilio"
+title: "Closed-Circuit SOP: 4-File Epistemic Architecture for AI Collaboration"
+version: "3.0"
+doi: "10.5281/zenodo.25144891"
+license: "CC-BY-4.0"

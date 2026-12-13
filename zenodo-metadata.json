@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "other",
+    "title": "Closed-Circuit SOP: 4-File Epistemic Architecture for AI Collaboration",
+    "creators": [
+      {
+        "name": "Zamorano, Emilio"
+      }
+    ],
+    "description": "<p>The Closed-Circuit SOP is a lightweight, zero-code documentation framework designed to prevent context drift, silent overwrites, and hallucinated connections during complex, multi-session AI projects.</p><p>It externalizes project memory into four plain-text Markdown files: a Master Architecture &amp; Handoff file, a Closed Circuit state/logic file, a Comprehensive Walkthrough for human readers, and a Consolidated Patch change-request ticket. The framework distinguishes Tier 1 (verified facts and requirements), Tier 2 (structurally required deductions), and Tier 3 (open exploratory questions); defines a Deliberate Boundary; and uses targeted OLD → NEW patches for controlled version maintenance.</p>",
+    "publication_date": "2026-12-12",
+    "version": "3.0",
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "language": "eng",
+    "keywords": [
+      "AI collaboration",
+      "large language models",
+      "epistemic architecture",
+      "context management",
+      "version control",
+      "human-AI collaboration",
+      "documentation framework"
+    ]
+  }
+}
