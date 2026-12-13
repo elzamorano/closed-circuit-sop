@@ -1,6 +1,39 @@
 # AI Collaboration SOP & 4-File Architecture Toolkit
 
 ## Quick-Start Guide & Operational Hygiene
+### 1. Day 1: The Bootstrap Prompt
+*To populate your initial templates automatically without filling in brackets manually, paste this prompt into a fresh chat alongside the blank templates below:*
+
+```markdown
+I want to build a new project using the 4-File Architecture SOP. Do not generate the full documents yet. Instead, act as my Lead Systems Architect and interview me in 3 short rounds to populate **File 1 (Master Architecture & Handoff)** and **File 2 (Closed Circuit)**:
+
+1. **Round 1 (Scope & Boundaries):** Ask me for the core objective, what constitutes Tier 1 verified facts/requirements, and where the Deliberate Boundary stops.
+2. **Round 2 (Structure & Rules):** Ask me for the system layers, core rules, and specific terminology constraints (what to keep strictly separate).
+3. **Round 3 (Open Edges):** Ask me for the top 3 Open Questions (Tier 3) we need to solve first.
+
+Ask Round 1 now and wait for my answers.
+```
+
+### 2. Context Window Hygiene (Multi-Session Maintenance)
+*To keep responses fast, accurate, and anchored to your current baseline over long projects:*
+
+* **The 15–20 Turn Rule:** When a chat thread becomes long or sluggish, declare an end-of-session patch.
+* **Clean Handoffs:** Lock your approved `OLD` → `NEW` edits into a **Consolidated Patch** (File 4), generate updated `v[Next]` baselines for Files 1 and 2, and close the chat.
+* **Fresh Starts:** Open a brand-new chat and attach **only** the newest `v[Next]` Master and Closed Circuit files. Leave old chat logs and superseded versions behind.
+
+---
+
+## Architecture Overview
+
+| File | Role | Audience | When to Use |
+| :--- | :--- | :--- | :--- |
+| **1. Master Architecture & Handoff** | System Prompt & Linter | AI Only | Paste at the start of every chat to enforce behavior, tiers, and wording rules. |
+| **2. Closed Circuit** | State File / Logic Spine | Shared (You & AI) | Attach alongside File 1 to hold the current structural truth and open questions. |
+| **3. Comprehensive Walkthrough** | Final Deliverable | Human Readers | Generate once the logic in File 2 is sound and ready for readable prose. |
+| **4. Consolidated Patch** | Version Control Ticket | Shared (You & AI) | Use mid-session to execute exact `OLD` → `NEW` edits without rewriting whole files. |
+
+---
+
 ### Optional Advanced: Multi-Model Circuit Protocol
 
 This is an optional operating mode for users who want higher epistemic pressure than a single-model workflow. It is not required to use the four-file architecture.
@@ -41,38 +74,6 @@ When the Tier 3 Open Questions document is provided to an AI (especially a Non-C
 #### When to Use This Mode
 Use the multi-model circuit when you want adversarial pressure on Tier 2 claims, cross-model stress-testing of proposals, and active user engagement on open questions.  
 Stay with single-model sessions when speed, simplicity, or maximum token economy is the higher priority.
-### 1. Day 1: The Bootstrap Prompt
-*To populate your initial templates automatically without filling in brackets manually, paste this prompt into a fresh chat alongside the blank templates below:*
-
-```markdown
-I want to build a new project using the 4-File Architecture SOP. Do not generate the full documents yet. Instead, act as my Lead Systems Architect and interview me in 3 short rounds to populate **File 1 (Master Architecture & Handoff)** and **File 2 (Closed Circuit)**:
-
-1. **Round 1 (Scope & Boundaries):** Ask me for the core objective, what constitutes Tier 1 verified facts/requirements, and where the Deliberate Boundary stops.
-2. **Round 2 (Structure & Rules):** Ask me for the system layers, core rules, and specific terminology constraints (what to keep strictly separate).
-3. **Round 3 (Open Edges):** Ask me for the top 3 Open Questions (Tier 3) we need to solve first.
-
-Ask Round 1 now and wait for my answers.
-```
-
-### 2. Context Window Hygiene (Multi-Session Maintenance)
-*To keep responses fast, accurate, and anchored to your current baseline over long projects:*
-
-* **The 15–20 Turn Rule:** When a chat thread becomes long or sluggish, declare an end-of-session patch.
-* **Clean Handoffs:** Lock your approved `OLD` → `NEW` edits into a **Consolidated Patch** (File 4), generate updated `v[Next]` baselines for Files 1 and 2, and close the chat.
-* **Fresh Starts:** Open a brand-new chat and attach **only** the newest `v[Next]` Master and Closed Circuit files. Leave old chat logs and superseded versions behind.
-
----
-
-## Architecture Overview
-
-| File | Role | Audience | When to Use |
-| :--- | :--- | :--- | :--- |
-| **1. Master Architecture & Handoff** | System Prompt & Linter | AI Only | Paste at the start of every chat to enforce behavior, tiers, and wording rules. |
-| **2. Closed Circuit** | State File / Logic Spine | Shared (You & AI) | Attach alongside File 1 to hold the current structural truth and open questions. |
-| **3. Comprehensive Walkthrough** | Final Deliverable | Human Readers | Generate once the logic in File 2 is sound and ready for readable prose. |
-| **4. Consolidated Patch** | Version Control Ticket | Shared (You & AI) | Use mid-session to execute exact `OLD` → `NEW` edits without rewriting whole files. |
-
----
 
 ## File 1: `Master_Architecture_and_Handoff_v[X].md`
 *Paste this at the start of every session to establish rules of engagement and prevent AI drift.*
