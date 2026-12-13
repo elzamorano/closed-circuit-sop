@@ -62,3 +62,13 @@ This work is licensed under the **Creative Commons Attribution 4.0 International
 
 **Suggested Citation:**
 > Zamorano, E. (2026). *Closed-Circuit SOP: 4-File Epistemic Architecture for AI Collaboration* (v3.0).
+
+---
+
+## Published Methodology — Version 3.0
+
+Emilio Zamorano (2026). *Closed-Circuit SOP: 4-File Epistemic Architecture for AI Collaboration.*
+
+[https://doi.org/10.5281/zenodo.25144891](https://doi.org/10.5281/zenodo.25144891)
+
+The formal methodology is archived on Zenodo. This repository provides the accompanying materials for practical implementation.
