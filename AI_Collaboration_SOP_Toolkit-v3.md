@@ -34,7 +34,7 @@ Ask Round 1 now and wait for my answers.
 
 ---
 
-### Optional Advanced: Multi-Model Circuit Protocol
+## Optional Advanced: Multi-Model Circuit Protocol
 
 This is an optional operating mode for users who want higher epistemic pressure than a single-model workflow. It is not required to use the four-file architecture.
 
