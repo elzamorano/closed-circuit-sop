@@ -34,6 +34,16 @@ Standard chat sessions degrade once a project spans multiple conversations or ex
 
 ---
 
+## Optional Advanced: Multi-Model Circuit Protocol
+
+For users who want additional epistemic pressure through multi-model collaboration, the toolkit includes an optional protocol for coordinating multiple AI systems.
+
+It establishes a **Compiler/Non-Compiler** distinction, structured handoffs, independent challenge rounds, and explicit user approval of baseline changes. It is optional; the four-file architecture works independently.
+
+**[Read the full Multi-Model Circuit Protocol](AI_Collaboration_SOP_Toolkit-v3.md#optional-advanced-multi-model-circuit-protocol)**
+
+---
+
 ## Quick Start
 
 ### 1. Day 1: Automated Setup (Bootstrap Prompt)
